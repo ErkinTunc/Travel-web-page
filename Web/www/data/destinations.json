@@ -2,7 +2,10 @@
   {
     "id": "izmir",
     "cardImage": "/img/places/izmir.jpeg",
-    "href": "/izmir.html"
+    "href": "/izmir.html",
+    "highlight": {
+      "order": 2
+    }
   },
   {
     "id": "bilbao",
@@ -12,7 +15,10 @@
   {
     "id": "madrid",
     "cardImage": "/img/places/madrid.webp",
-    "href": "/madrid.html"
+    "href": "/madrid.html",
+    "highlight": {
+      "order": 1
+    }
   },
   {
     "id": "montpellier",
@@ -42,7 +48,11 @@
   {
     "id": "tokyo",
     "cardImage": "/img/places/tokyo.jpg",
-    "href": "https://en.wikipedia.org/wiki/Tokyo"
+    "href": "https://en.wikipedia.org/wiki/Tokyo",
+    "highlight": {
+      "order": 3,
+      "href": "#"
+    }
   },
   {
     "id": "bali",
