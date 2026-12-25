@@ -32,8 +32,12 @@ export async function loadCity(cityId, baseURL = new URL("../../", import.meta.u
  * Validates the city and the content sections it provides.
  */
 function validateCityData(cityId, city, text) {
-  if (city?.id !== cityId || !isObject(city.modalImages)) {
+  if (city?.id !== cityId || !isObject(city.modalImages) || !isObject(text)) {
     throw new Error(`Invalid city data: ${cityId}`);
+  }
+
+  if (text.metadata !== undefined) {
+    validateMetadata(text.metadata);
   }
 
   if (city.hero !== undefined || text.hero !== undefined) {
@@ -52,6 +56,14 @@ function validateCityData(cityId, city, text) {
 
   if (city.cheatCard !== undefined || text.cheatCard !== undefined) {
     validateCheatCard(city.cheatCard, text.cheatCard);
+  }
+}
+
+// ------------ Metadata Validation --------------
+
+function validateMetadata(metadata) {
+  if (!isText(metadata?.title) || !isText(metadata?.description)) {
+    throw new Error("Invalid city metadata");
   }
 }
 

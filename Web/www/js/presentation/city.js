@@ -28,6 +28,10 @@ async function initializeCityPage() {
   try {
     const { city, text } = await loadCity(cityId);
 
+    if (text.metadata) {
+      renderMetadata(text.metadata);
+    }
+
     if (heroTitle) {
       renderHero(heroSection, heroTitle, city.hero, text.hero);
     }
@@ -72,6 +76,18 @@ async function initializeCityPage() {
     if (cheatCardSection) {
       cheatCardSection.setAttribute("aria-busy", "false");
     }
+  }
+}
+
+// ------------ Metadata Rendering --------------
+
+function renderMetadata(metadata) {
+  document.title = metadata.title;
+
+  const description = document.querySelector('meta[name="description"]');
+
+  if (description) {
+    description.setAttribute("content", metadata.description);
   }
 }
 
