@@ -30,7 +30,11 @@
         },
         " make it a unique stop, offering vibrant culture, historic sites, and Aegean charm."
       ]
-    ]
+    ],
+    "highlight": {
+      "country": "Turkey",
+      "imageAlt": "Izmir Clock Tower in Konak Square, Turkey"
+    }
   },
   "bilbao": {
     "name": "Bilbao",
@@ -123,7 +127,11 @@
         },
         ", adds to its charm. As Spain’s political and cultural center, Madrid offers a dynamic and welcoming atmosphere that makes it a must-visit destination."
       ]
-    ]
+    ],
+    "highlight": {
+      "country": "Spain",
+      "imageAlt": "Skyline and cultural landmarks of Madrid, Spain"
+    }
   },
   "montpellier": {
     "name": "Montpellier",
@@ -344,7 +352,11 @@
         },
         ", Tokyo offers a mix of traditional and futuristic experiences."
       ]
-    ]
+    ],
+    "highlight": {
+      "country": "Japan",
+      "imageAlt": "Tokyo city skyline with modern buildings and lights, Japan"
+    }
   },
   "bali": {
     "name": "Bali",
