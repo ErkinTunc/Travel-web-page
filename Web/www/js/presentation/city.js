@@ -1,10 +1,11 @@
 import { loadCity } from "../repositories/cityRepository.js";
+import { createMarkdownParagraph } from "./markdownRenderer.js";
 
-// ------------ Page Initialization ------------
+// ------------ Page Initialization --------------
 
 /**
- * Loads city content, renders the introduction
- * and manages the loading and error states.
+ * Loads city content, renders the introduction and manages
+ * its loading and error states.
  */
 async function initializeCityPage() {
   const cityId = document.querySelector("main").dataset.cityId;
@@ -24,67 +25,27 @@ async function initializeCityPage() {
   }
 }
 
-// ------------ Introduction Rendering ------------
+// ------------ Introduction Rendering --------------
 
 function renderIntroduction(container, introduction, modalImages) {
   const title = document.createElement("h2");
 
   title.textContent = introduction.title;
 
-  const paragraphs = introduction.paragraphs.map(parts =>
-    createParagraph(parts, modalImages)
-  );
+  const elements = [title];
 
-  container.replaceChildren(title, ...paragraphs);
-}
+  for (const markdown of introduction.paragraphs) {
+    const paragraph = createMarkdownParagraph(
+      markdown,
+      modalImages,
+      "fullscreen-img city-introduction"
+    );
 
-// ------------ Rich Text Helpers ------------
-
-function createParagraph(parts, modalImages) {
-  const paragraph = document.createElement("p");
-
-  paragraph.append(
-    ...parts.map(part => createTextPart(part, modalImages))
-  );
-
-  return paragraph;
-}
-
-/**
- * Converts a validated text part into a DOM node
- * without interpreting its content as HTML.
- *
- * @param {string|object} part - Plain text, emphasis or modal reference.
- * @param {object} modalImages - Modal image paths indexed by ID.
- * @returns {Node}
- */
-function createTextPart(part, modalImages) {
-  if (typeof part === "string") {
-    return document.createTextNode(part);
+    elements.push(paragraph);
   }
 
-  if (Object.hasOwn(part, "modal")) {
-    return createModalTrigger(part, modalImages);
-  }
-
-  const tag = Object.hasOwn(part, "strong") ? "strong" : "em";
-  const emphasis = document.createElement(tag);
-
-  emphasis.textContent = part[tag];
-
-  return emphasis;
+  container.replaceChildren(...elements);
 }
-
-function createModalTrigger({ modal, text }, modalImages) {
-  const trigger = document.createElement("span");
-
-  trigger.className = "fullscreen-img city-introduction";
-  trigger.dataset.imgSrc = modalImages[modal];
-  trigger.textContent = text;
-
-  return trigger;
-}
-
-// ------------ Initialization ------------
 
 await initializeCityPage();
+
