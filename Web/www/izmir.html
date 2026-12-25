@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -45,51 +45,16 @@
     <link rel="stylesheet" href="/styles/cities/izmir.css" />
     <!-- JavaScript -->
     <script src="/js/small-cities-shared.js" defer></script>
+    <script type="module" src="/js/presentation/header.js"></script>
     <script type="module" src="/js/presentation/footer.js"></script>
 
     <title>Travel Page</title>
   </head>
   <body>
-    <header>
-      <div id="page-logo">
-        <a href="/index.html">Travel Goals</a>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="/places.html">Destinations</a></li>
-          <li><a href="/login.html">Login</a></li>
-          <li><a href="/chatbox.html">Forum</a></li>
-        </ul>
-      </nav>
-      <a href="#side-drawer" class="menu-btn">
-        <span></span>
-        <span></span>
-        <span></span>
-      </a>
-    </header>
-    <!--Side Drawer -->
-    <aside id="side-drawer">
-      <header>
-        <a href="#" class="menu-btn">
-          <span></span>
-          <span></span>
-          <span></span>
-        </a>
-      </header>
-      <nav>
-        <ul>
-          <li>
-            <a href="/places.html">Destinations</a>
-          </li>
-          <li>
-            <a href="/login.html">Login</a>
-          </li>
-          <li>
-            <a href="/chatbox.html">Forum</a>
-          </li>
-        </ul>
-      </nav>
-    </aside>
+    <header id="site-header"></header>
+
+    <aside id="side-drawer"></aside>
+    
     <!-- The Fullscreen Image Modal -->
     <aside id="myModal" class="modal">
       <!--JavaScript-->

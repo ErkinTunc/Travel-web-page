@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -53,51 +53,16 @@
     <link rel="stylesheet" href="/styles/cities/madrid.css" />
     <!-- JavaScript -->
     <script src="/js/big-cities-shared.js" defer></script>
+    <script type="module" src="/js/presentation/header.js"></script>
     <script type="module" src="/js/presentation/footer.js"></script>
 
     <title>Travel Page</title>
   </head>
   <body>
-    <header>
-      <div id="page-logo">
-        <a href="/index.html">Travel Goals</a>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="/places.html">Destinations</a></li>
-          <li><a href="/login.html">Login</a></li>
-          <li><a href="/chatbox.html">Forum</a></li>
-        </ul>
-      </nav>
-      <a href="#side-drawer" class="menu-btn">
-        <span></span>
-        <span></span>
-        <span></span>
-      </a>
-    </header>
-    <!--Side Drawer -->
-    <aside id="side-drawer">
-      <header>
-        <a href="#" class="menu-btn">
-          <span></span>
-          <span></span>
-          <span></span>
-        </a>
-      </header>
-      <nav>
-        <ul>
-          <li>
-            <a href="/places.html">Destinations</a>
-          </li>
-          <li>
-            <a href="/login.html">Login</a>
-          </li>
-          <li>
-            <a href="/chatbox.html">Forum</a>
-          </li>
-        </ul>
-      </nav>
-    </aside>
+    <header id="site-header"></header>
+
+    <aside id="side-drawer"></aside>
+    
     <!-- The Fullscreen Image Modal -->
     <aside id="myModal" class="modal">
       <!--JavaScript-->
@@ -167,7 +132,11 @@
           <li>
             <article>
               <div class="parallax" id="idRoyalPalace">
-                <div class="caption" role="img" aria-label="Royal Palace of Madrid exterior view">
+                <div
+                  class="caption"
+                  role="img"
+                  aria-label="Royal Palace of Madrid exterior view"
+                >
                   <span class="border">Royal Palace of Madrid</span>
                 </div>
               </div>
@@ -211,7 +180,11 @@
           <li>
             <article>
               <div class="parallax" id="plazaMayor">
-                <div class="caption" role="img" aria-label="Historic Plaza Mayor square in Madrid">
+                <div
+                  class="caption"
+                  role="img"
+                  aria-label="Historic Plaza Mayor square in Madrid"
+                >
                   <span class="border">Plaza Mayor</span>
                 </div>
               </div>
@@ -254,7 +227,11 @@
           <li>
             <article>
               <div class="parallax" id="retiroParc">
-                <div class="caption" role="img" aria-label="Lush Retiro Park with pond in Madrid">
+                <div
+                  class="caption"
+                  role="img"
+                  aria-label="Lush Retiro Park with pond in Madrid"
+                >
                   <span class="border">Retiro Park</span>
                 </div>
               </div>
