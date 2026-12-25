@@ -10,6 +10,10 @@ import { renderCheatCard } from "./cheatCardRenderer.js";
  */
 async function initializeCityPage() {
   const cityId = document.querySelector("main").dataset.cityId;
+
+  const heroSection = document.getElementById("hero");
+  const heroTitle = document.getElementById("city-hero-title");
+
   const introductionSection = document.getElementById("city-introduction");
   const introductionContent = document.getElementById("introduction-content");
   const introductionStatus = document.getElementById("introduction-status");
@@ -24,6 +28,10 @@ async function initializeCityPage() {
   try {
     const { city, text } = await loadCity(cityId);
 
+    if (heroTitle) {
+      renderHero(heroSection, heroTitle, city.hero, text.hero);
+    }
+
     renderIntroduction(introductionContent, text.introduction, city.modalImages);
 
     if (attractionsList) {
@@ -35,6 +43,10 @@ async function initializeCityPage() {
       renderCheatCard(cheatCardSection, city.cheatCard, text.cheatCard);
     }
   } catch (error) {
+    if (heroTitle) {
+      heroTitle.textContent = "Could not load city.";
+    }
+
     introductionStatus.textContent = "Could not load city introduction.";
 
     if (attractionsStatus) {
@@ -47,6 +59,10 @@ async function initializeCityPage() {
 
     console.error(error);
   } finally {
+    if (heroTitle) {
+      heroSection.setAttribute("aria-busy", "false");
+    }
+
     introductionSection.setAttribute("aria-busy", "false");
 
     if (attractionsList) {
@@ -57,6 +73,13 @@ async function initializeCityPage() {
       cheatCardSection.setAttribute("aria-busy", "false");
     }
   }
+}
+
+// ------------ Hero Rendering --------------
+
+function renderHero(section, title, hero, text) {
+  section.style.backgroundImage = `url("${hero.image}")`;
+  title.textContent = text.title;
 }
 
 // ------------ Introduction Rendering --------------

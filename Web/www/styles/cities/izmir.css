@@ -19,11 +19,6 @@ body {
   color: var(--text-color);
 }
 
-/* ========= HERO SECTION ========= */
-#hero {
-  background-image: url("/img/places/izmir/izmir-saat-kulesi3.jpg");
-}
-
 /* ========= CITY INTRODUCTION ========= */
 #city-introduction {
   background: linear-gradient(

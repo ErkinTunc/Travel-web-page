@@ -36,6 +36,10 @@ function validateCityData(cityId, city, text) {
     throw new Error(`Invalid city data: ${cityId}`);
   }
 
+  if (city.hero !== undefined || text.hero !== undefined) {
+    validateHero(city.hero, text.hero);
+  }
+
   if (!isText(text?.introduction?.title)) {
     throw new Error(`Invalid introduction: ${cityId}`);
   }
@@ -48,6 +52,14 @@ function validateCityData(cityId, city, text) {
 
   if (city.cheatCard !== undefined || text.cheatCard !== undefined) {
     validateCheatCard(city.cheatCard, text.cheatCard);
+  }
+}
+
+// ------------ Hero Validation --------------
+
+function validateHero(hero, text) {
+  if (!isValidImagePath(hero?.image) || !isText(text?.title)) {
+    throw new Error("Invalid city hero");
   }
 }
 

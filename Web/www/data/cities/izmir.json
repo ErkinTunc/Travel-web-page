@@ -1,5 +1,8 @@
 {
   "id": "izmir",
+  "hero": {
+    "image": "/img/places/izmir/izmir-saat-kulesi3.jpg"
+  },
   "modalImages": {
     "ephesus": "/img/places/izmir/ephesus-trip.jpg",
     "alsancak": "/img/places/izmir/alsancak.webp",

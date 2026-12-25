@@ -32,7 +32,6 @@ header nav a:focus {
 /*-------------------INTRODUCTION---------------------*/
 #hero {
   height: 50rem;
-  background-image: url("/img/places/izmir/izmir-saat-kulesi3.jpg");
   background-position: center;
   background-size: cover;
 }

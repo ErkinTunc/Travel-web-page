@@ -1,4 +1,7 @@
 {
+  "hero": {
+    "title": "Izmir"
+  },
   "introduction": {
     "title": "Welcome to Izmir",
     "paragraphs": [
