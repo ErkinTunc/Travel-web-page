@@ -45,6 +45,10 @@ function validateCityData(cityId, city, text) {
   if (city.attractions !== undefined || text.attractions !== undefined) {
     validateAttractions(city, text);
   }
+
+  if (city.cheatCard !== undefined || text.cheatCard !== undefined) {
+    validateCheatCard(city.cheatCard, text.cheatCard);
+  }
 }
 
 // ------------ Attraction Validation --------------
@@ -131,6 +135,33 @@ function validateImage(imagePath, text, context) {
       !isText(text?.imageAlt) ||
       !isText(text?.caption)) {
     throw new Error(`Invalid image or image text: ${context}`);
+  }
+}
+
+// ------------ Cheat Card Validation --------------
+
+/**
+ * Checks the table heading, column labels and translated rows.
+ */
+function validateCheatCard(rows, text) {
+  if (!isText(text?.title) ||
+      !isText(text?.columns?.feature) ||
+      !isText(text?.columns?.details)) {
+    throw new Error("Missing cheat card headings");
+  }
+
+  validateMatchingIds(rows, text.rows, "cheat card");
+
+  for (const row of rows) {
+    const translation = text.rows[row.id];
+
+    if (!isText(translation?.feature) || !isText(translation?.details)) {
+      throw new Error(`Invalid cheat card row: ${row.id}`);
+    }
+
+    if (row.active !== undefined && typeof row.active !== "boolean") {
+      throw new Error(`Invalid cheat card row style: ${row.id}`);
+    }
   }
 }
 

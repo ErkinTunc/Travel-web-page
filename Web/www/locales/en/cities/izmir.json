@@ -102,5 +102,54 @@
         }
       }
     }
+  },
+  "cheatCard": {
+    "title": "Izmir City Cheat Card",
+    "columns": {
+      "feature": "Feature",
+      "details": "Details"
+    },
+    "rows": {
+      "tourist-areas": {
+        "feature": "Popular Tourist Areas",
+        "details": "Çeşme, Alaçatı, Şirince, Foça, Selçuk"
+      },
+      "historical-sites": {
+        "feature": "Historical Sites",
+        "details": "Ephesus Ancient City, Agora, Bergama, Kadifekale, İzmir Clock Tower"
+      },
+      "museums-and-galleries": {
+        "feature": "Museums and Galleries",
+        "details": "İzmir Archaeology Museum, İzmir History and Art Museum, Ephesus Museum, Atatürk Museum"
+      },
+      "natural-attractions": {
+        "feature": "Natural Attractions",
+        "details": "Karagöl, İzmir Bird Paradise, Spil Mountain National Park, Dilek Peninsula National Park"
+      },
+      "beaches": {
+        "feature": "Beaches",
+        "details": "Ilıca Beach, Altınkum Beach, Ayayorgi Bay, Delikli Bay"
+      },
+      "festivals-and-events": {
+        "feature": "Festivals and Events",
+        "details": "İzmir International Fair, Alaçatı Herb Festival, İzmir European Jazz Festival"
+      },
+      "shopping-areas": {
+        "feature": "Shopping Areas",
+        "details": "Kemeraltı Bazaar, Alsancak, Çeşme Marina, Alaçatı Boutiques"
+      },
+      "local-foods": {
+        "feature": "Must-Try Local Foods",
+        "details": "Kumru, Boyoz, Lokma, İzmir Köfte, İzmir Bomba , Olive Oil Dishes"
+      },
+      "nightlife": {
+        "feature": "Nightlife",
+        "details": "Alsancak, Kordon, Karşıyaka, Alaçatı Nightclubs and Bars"
+      },
+      "scenic-spots": {
+        "feature": "Scenic Spots",
+        "details": "Kordon Coast, Historical Elevator, Çeşme Castle View, Şirince Village"
+      }
+    }
   }
 }

@@ -91,5 +91,38 @@
         }
       ]
     }
+  ],
+  "cheatCard": [
+    {
+      "id": "tourist-areas"
+    },
+    {
+      "id": "historical-sites",
+      "active": true
+    },
+    {
+      "id": "museums-and-galleries"
+    },
+    {
+      "id": "natural-attractions"
+    },
+    {
+      "id": "beaches"
+    },
+    {
+      "id": "festivals-and-events"
+    },
+    {
+      "id": "shopping-areas"
+    },
+    {
+      "id": "local-foods"
+    },
+    {
+      "id": "nightlife"
+    },
+    {
+      "id": "scenic-spots"
+    }
   ]
 }
