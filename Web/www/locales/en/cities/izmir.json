@@ -4,38 +4,789 @@
     "paragraphs": [
       [
         "Welcome to ",
-        { "strong": "Izmir" },
+        {
+          "strong": "Izmir"
+        },
         ", a stunning coastal city in Turkey, where ",
-        { "em": "history" },
+        {
+          "em": "history"
+        },
         " and ",
-        { "em": "modernity" },
+        {
+          "em": "modernity"
+        },
         " come together to create an unforgettable experience. Known as the ",
-        { "strong": "\"Pearl of the Aegean\"" },
+        {
+          "strong": "\"Pearl of the Aegean\""
+        },
         ", Izmir offers visitors a unique blend of ",
-        { "strong": "ancient wonders" },
+        {
+          "strong": "ancient wonders"
+        },
         ", ",
-        { "strong": "beautiful beaches" },
+        {
+          "strong": "beautiful beaches"
+        },
         ", lively festivals, and vibrant nightlife. From the ",
-        { "modal": "ephesus", "text": "ancient city of Ephesus" },
+        {
+          "modal": "ephesus",
+          "text": "ancient city of Ephesus"
+        },
         " to the lively streets of ",
-        { "modal": "alsancak", "text": "Alsancak" },
+        {
+          "modal": "alsancak",
+          "text": "Alsancak"
+        },
         ", Izmir is full of places to explore and ",
-        { "em": "moments to cherish" },
+        {
+          "em": "moments to cherish"
+        },
         "."
       ],
       [
         "Whether you're here for a ",
-        { "strong": "relaxing beach escape" },
+        {
+          "strong": "relaxing beach escape"
+        },
         ", an ",
-        { "strong": "adventurous exploration" },
+        {
+          "strong": "adventurous exploration"
+        },
         " of historical sites, or a taste of the ",
-        { "strong": "local flavors" },
+        {
+          "strong": "local flavors"
+        },
         ", Izmir has something for everyone. Get ready to dive into a city where ",
-        { "em": "tradition meets innovation" },
+        {
+          "em": "tradition meets innovation"
+        },
         ", all set against the breathtaking backdrop of the ",
-        { "strong": "Aegean Sea" },
+        {
+          "strong": "Aegean Sea"
+        },
         "."
       ]
     ]
+  },
+  "attractions": {
+    "clock-tower": {
+      "blocks": {
+        "main": {
+          "imageAlt": "Izmir Clock Tower in Konak Square, iconic landmark of Izmir, Turkey",
+          "caption": "Izmir Clock Tower",
+          "title": "İzmir Clock Tower: A Timeless Landmark",
+          "paragraphs": [
+            [
+              " Located at the heart of ",
+              {
+                "strong": "Konak Square"
+              },
+              ", the",
+              {
+                "modal": "clock-tower-detail",
+                "text": [
+                  " ",
+                  {
+                    "strong": "Izmir Clock Tower"
+                  }
+                ]
+              },
+              " stands as one of the city’s most iconic symbols. Built in ",
+              {
+                "strong": "1901"
+              },
+              " to celebrate the 25th anniversary of ",
+              {
+                "em": "Sultan Abdulhamid II’s"
+              },
+              " reign, this beautiful, intricately designed clock tower has become a ",
+              {
+                "strong": "must-visit"
+              },
+              " for anyone exploring İzmir. The tower, standing at ",
+              {
+                "strong": "25 meters high"
+              },
+              ", boasts ",
+              {
+                "em": "Ottoman architecture"
+              },
+              " with stunning details that showcase İzmir’s historical richness. "
+            ],
+            [
+              " Surrounded by ",
+              {
+                "strong": "palm trees"
+              },
+              " and vibrant city life, the area around the ",
+              {
+                "strong": "Clock Tower"
+              },
+              " is perfect for ",
+              {
+                "strong": "sightseeing"
+              },
+              ", ",
+              {
+                "strong": "photography"
+              },
+              ", and soaking in the ",
+              {
+                "em": "local atmosphere"
+              },
+              ". Whether day or night, the Clock Tower is a ",
+              {
+                "strong": "captivating piece of history"
+              },
+              " and a true İzmir landmark that reflects the ",
+              {
+                "em": "spirit of the city"
+              },
+              ". "
+            ]
+          ]
+        }
+      }
+    },
+    "ephesus": {
+      "blocks": {
+        "library": {
+          "imageAlt": "Library of Celsus at Ephesus, ancient Roman library in Izmir, Turkey",
+          "caption": "Ephesus Library of Celsus",
+          "title": "Ephesus Ancient City: A Journey Through Ancient Civilization",
+          "paragraphs": [
+            [
+              " Located near the town of ",
+              {
+                "strong": "Selçuk"
+              },
+              ", ",
+              {
+                "strong": "Ephesus (Efes)"
+              },
+              " is one of the most ",
+              {
+                "em": "remarkable"
+              },
+              " and ",
+              {
+                "em": "well-preserved"
+              },
+              " ancient cities in the world, making it a top attraction for visitors to İzmir. Dating back to the ",
+              {
+                "strong": "10th century BC"
+              },
+              ", Ephesus was once a major hub of ",
+              {
+                "strong": "trade"
+              },
+              ", ",
+              {
+                "strong": "culture"
+              },
+              ", and ",
+              {
+                "strong": "religion"
+              },
+              " in the ancient world. Today, it offers a breathtaking glimpse into history with its ",
+              {
+                "strong": "grand ruins"
+              },
+              " and monumental structures. "
+            ]
+          ]
+        },
+        "theater": {
+          "imageAlt": "Grand Theater of Ephesus, ancient amphitheater with seating capacity 25,000",
+          "caption": "Ephesus Theater",
+          "paragraphs": [
+            [
+              " Highlights of ",
+              {
+                "strong": "Ephesus"
+              },
+              " include the majestic ",
+              {
+                "modal": "celsus-library-night",
+                "text": [
+                  {
+                    "strong": "Library of Celsus"
+                  }
+                ]
+              },
+              ", the ",
+              {
+                "modal": "ephesus-great-theater",
+                "text": [
+                  {
+                    "strong": "Great Theater"
+                  }
+                ]
+              },
+              " with a capacity of ",
+              {
+                "strong": "25,000 seats"
+              },
+              ", and the ",
+              {
+                "modal": "temple-of-artemis",
+                "text": "Temple of Artemis"
+              },
+              " —one of the ",
+              {
+                "em": "Seven Wonders of the Ancient World"
+              },
+              ". Walking through its ",
+              {
+                "strong": "marble streets"
+              },
+              ", you’ll find ",
+              {
+                "strong": "temples"
+              },
+              ", ancient ",
+              {
+                "strong": "baths"
+              },
+              ", and even a ",
+              {
+                "strong": "Roman-era public restroom"
+              },
+              ", each telling stories of a bygone era. Ephesus is a ",
+              {
+                "strong": "must-see destination"
+              },
+              " for history enthusiasts and anyone looking to experience the grandeur of ancient civilization up close. "
+            ]
+          ]
+        }
+      }
+    },
+    "kemeralti-bazaar": {
+      "blocks": {
+        "main": {
+          "imageAlt": "Vibrant Izmir Kemeraltı Bazaar market streets",
+          "caption": "Izmir Kemeraltı Bazaar",
+          "title": "Kemeraltı Bazaar: The Heartbeat of İzmir’s Culture and Commerce",
+          "paragraphs": [
+            [
+              " ",
+              {
+                "strong": "Kemeraltı Bazaar"
+              },
+              ", located in the heart of İzmir, is one of Turkey's oldest and most ",
+              {
+                "em": "vibrant markets"
+              },
+              ", with roots dating back to the ",
+              {
+                "strong": "17th century"
+              },
+              ". Spanning a maze of ",
+              {
+                "strong": "lively streets"
+              },
+              " and ",
+              {
+                "strong": "historic arcades"
+              },
+              ", this bazaar offers a ",
+              {
+                "em": "sensory journey"
+              },
+              " through the sights, sounds, and flavors of ",
+              {
+                "strong": "traditional Turkish life"
+              },
+              ". "
+            ],
+            [
+              " Visitors can explore a wide range of shops, selling everything from ",
+              {
+                "strong": "spices"
+              },
+              ", ",
+              {
+                "strong": "teas"
+              },
+              ", handmade ",
+              {
+                "strong": "textiles"
+              },
+              ", and ",
+              {
+                "strong": "jewelry"
+              },
+              " to ",
+              {
+                "strong": "souvenirs"
+              },
+              " and ",
+              {
+                "strong": "antiques"
+              },
+              ". Alongside its bustling marketplaces, ",
+              {
+                "strong": "Kemeraltı"
+              },
+              " is also home to charming ",
+              {
+                "strong": "coffeehouses"
+              },
+              ", Turkish delight shops, and authentic eateries where visitors can sample local favorites like ",
+              {
+                "em": [
+                  "“",
+                  {
+                    "modal": "kumru",
+                    "text": "Kumru"
+                  },
+                  "” sandwiches"
+                ]
+              },
+              " and ",
+              {
+                "em": [
+                  "\"",
+                  {
+                    "modal": "boyoz",
+                    "text": "Boyoz"
+                  },
+                  "\" pastries"
+                ]
+              },
+              ". Beyond shopping, it offers a window into ",
+              {
+                "strong": "İzmir’s culture and heritage"
+              },
+              ", making it a ",
+              {
+                "strong": "must-visit destination"
+              },
+              " for anyone exploring the city. "
+            ]
+          ]
+        }
+      }
+    },
+    "historical-elevator": {
+      "blocks": {
+        "elevator": {
+          "imageAlt": "Historical Elevator in Izmir, connecting Karataş and Halil Rıfat Pasha areas",
+          "caption": "Izmir Historical Elevator",
+          "title": "Historical Elevator: A Scenic Landmark with a Unique Story",
+          "paragraphs": [
+            [
+              " The ",
+              {
+                "strong": "Historical Elevator"
+              },
+              ", or ",
+              {
+                "em": [
+                  "\"",
+                  {
+                    "modal": "historical-elevator",
+                    "text": "Tarihi Asansör"
+                  },
+                  "\""
+                ]
+              },
+              ", is a cherished icon of İzmir, offering not only ",
+              {
+                "strong": "breathtaking views"
+              },
+              " but also a captivating tale of ",
+              {
+                "em": "connection"
+              },
+              " and ",
+              {
+                "em": "culture"
+              },
+              ". Built in ",
+              {
+                "strong": "1907"
+              },
+              " by the influential Jewish businessman ",
+              {
+                "strong": "Nesim Levi Bayraklıoğlu"
+              },
+              ", this elevator originally served to bridge two distinct neighborhoods—",
+              {
+                "strong": "Karataş"
+              },
+              " at sea level and ",
+              {
+                "strong": "Halil Rıfat Pasha"
+              },
+              " on the hilltop—sparing residents from climbing a steep ",
+              {
+                "strong": "155-step staircase"
+              },
+              ". This visionary structure soon became a beloved part of daily life, symbolizing the ",
+              {
+                "em": "unity"
+              },
+              " and ",
+              {
+                "em": "resilience"
+              },
+              " of the people of İzmir. "
+            ],
+            [
+              " Adding to its charm is the legacy of ",
+              {
+                "strong": [
+                  {
+                    "modal": "dario-moreno",
+                    "text": "Dario Moreno"
+                  }
+                ]
+              },
+              ", a famed ",
+              {
+                "strong": "singer, musician,"
+              },
+              " and ",
+              {
+                "strong": "actor"
+              },
+              " who grew up in the vibrant ",
+              {
+                "strong": "Karataş district"
+              },
+              ". Born into a modest Jewish family, Moreno rose to international fame, and his music—characterized by his ",
+              {
+                "em": "rich voice"
+              },
+              " and ",
+              {
+                "em": "heartfelt delivery"
+              },
+              "—brought a touch of İzmir to audiences around the world. Even as he gained recognition abroad, he remained deeply connected to İzmir and to the Karataş neighborhood, where he spent his childhood. His connection to the ",
+              {
+                "strong": "Historical Elevator"
+              },
+              ", which he often used as a boy, became so iconic that the street leading to the elevator was later named ",
+              {
+                "em": [
+                  "“",
+                  {
+                    "modal": "dario-moreno-street",
+                    "text": "Dario Moreno Street"
+                  },
+                  "”"
+                ]
+              },
+              " in his honor. "
+            ],
+            [
+              " ",
+              {
+                "small": "Fun fact: Dario Moreno's impact on İzmir's music scene is still felt today, with many of his songs remaining beloved classics in Turkish culture."
+              },
+              " "
+            ]
+          ]
+        },
+        "moreno": {
+          "imageAlt": "Famous singer Dario Moreno, cultural icon of Izmir",
+          "caption": "Musician Dario Moreno",
+          "paragraphs": [
+            [
+              " Today, visitors can walk up ",
+              {
+                "strong": "Dario Moreno Street"
+              },
+              " and feel the echoes of his legacy, enjoying the nostalgic ",
+              {
+                "strong": "cafés"
+              },
+              " and small ",
+              {
+                "strong": "artisan shops"
+              },
+              " along the way. ",
+              {
+                "modal": "elevator-terrace",
+                "text": [
+                  "The elevator’s ",
+                  {
+                    "strong": "observation terrace"
+                  }
+                ]
+              },
+              " offers a sweeping view of İzmir’s coastline, where locals and tourists alike can imagine the city as Moreno saw it, and listen to his music in the very place he once called home. ",
+              {
+                "br": true
+              },
+              " ",
+              {
+                "small": "Fun fact: Many visitors bring their own speakers to play Dario Moreno’s songs, adding to the magical atmosphere of the spot."
+              },
+              " "
+            ],
+            [
+              " With its unique ",
+              {
+                "strong": "architectural design"
+              },
+              ", cultural significance, and connection to one of İzmir’s most cherished artists, the ",
+              {
+                "strong": "Historical Elevator"
+              },
+              " is not just a convenient means of transportation. It’s a poignant reminder of İzmir’s layered history, where diverse ",
+              {
+                "strong": "communities"
+              },
+              ", ",
+              {
+                "strong": "cultures"
+              },
+              ", and ",
+              {
+                "strong": "generations"
+              },
+              " come together to create a city as ",
+              {
+                "em": "harmonious"
+              },
+              " and ",
+              {
+                "em": "soulful"
+              },
+              " as Dario Moreno’s songs. "
+            ]
+          ]
+        }
+      }
+    },
+    "alacati": {
+      "blocks": {
+        "main": {
+          "title": "Alaçatı: A Charming Coastal Getaway on the Aegean",
+          "paragraphs": [
+            [
+              " ",
+              {
+                "strong": "Alaçatı"
+              },
+              ", located on the ",
+              {
+                "strong": "Çeşme Peninsula"
+              },
+              " near İzmir, is a picturesque coastal town celebrated for its stunning ",
+              {
+                "strong": [
+                  " ",
+                  {
+                    "modal": "alacati-stone-houses",
+                    "text": "stone houses"
+                  }
+                ]
+              },
+              ", vibrant ",
+              {
+                "strong": [
+                  {
+                    "modal": "alacati-streets",
+                    "text": "bougainvillea-lined streets"
+                  }
+                ]
+              },
+              ", and breezy ",
+              {
+                "strong": "Mediterranean atmosphere"
+              },
+              ". Known as one of Turkey’s most beautiful and iconic towns, ",
+              {
+                "strong": "Alaçatı"
+              },
+              " offers a unique blend of ",
+              {
+                "em": "history"
+              },
+              ", ",
+              {
+                "em": "culture"
+              },
+              ", and seaside relaxation that draws visitors from around the world. "
+            ],
+            [
+              " ",
+              {
+                "strong": "Alaçatı’s"
+              },
+              " historic architecture, ",
+              {
+                "strong": "cobbled streets"
+              },
+              ", and ",
+              {
+                "strong": [
+                  {
+                    "modal": "alacati-windmills",
+                    "text": "windmills"
+                  }
+                ]
+              },
+              " retain the character and charm of a bygone era. The town has become a popular destination for both local and international travelers, not only for its beauty but also for its ",
+              {
+                "em": "bohemian vibe"
+              },
+              " and ",
+              {
+                "em": "lively atmosphere"
+              },
+              ". It’s especially renowned for its ",
+              {
+                "strong": "cafes"
+              },
+              ", ",
+              {
+                "strong": "boutique hotels"
+              },
+              ", and ",
+              {
+                "strong": "artisan shops"
+              },
+              ", each offering ",
+              {
+                "em": "unique"
+              },
+              " and ",
+              {
+                "em": "authentic experiences"
+              },
+              ". "
+            ],
+            [
+              " ",
+              {
+                "strong": "Alaçatı"
+              },
+              " is also famed for its ",
+              {
+                "strong": "windsurfing"
+              },
+              " and ",
+              {
+                "strong": "kitesurfing spots"
+              },
+              ", thanks to its strong, steady winds and shallow ",
+              {
+                "strong": "turquoise waters"
+              },
+              ". Visitors can enjoy a range of ",
+              {
+                "em": "water sports"
+              },
+              " or relax on nearby beaches like ",
+              {
+                "modal": "ilica-beach",
+                "text": [
+                  {
+                    "strong": "Ilıca"
+                  },
+                  " beach"
+                ]
+              },
+              " and ",
+              {
+                "modal": "delikli-bay",
+                "text": [
+                  {
+                    "strong": "Delikli"
+                  },
+                  " beach"
+                ]
+              },
+              ", known for their ",
+              {
+                "em": "crystal-clear waters"
+              },
+              " and ",
+              {
+                "em": "sandy shores"
+              },
+              ". "
+            ],
+            [
+              " Another highlight of ",
+              {
+                "strong": "Alaçatı"
+              },
+              " is the ",
+              {
+                "strong": "Alaçatı Herb Festival"
+              },
+              ", held each spring, where local farmers, chefs, and artisans come together to celebrate the region’s rich culinary heritage. The festival is a ",
+              {
+                "em": "feast for the senses"
+              },
+              ", featuring locally grown herbs, olive oil dishes, and traditional delicacies, along with ",
+              {
+                "strong": "music"
+              },
+              ", ",
+              {
+                "strong": "folk performances"
+              },
+              ", and ",
+              {
+                "strong": "cooking workshops"
+              },
+              ". "
+            ],
+            [
+              " Whether you're exploring its quaint ",
+              {
+                "strong": "alleyways"
+              },
+              ", relaxing in a cozy ",
+              {
+                "strong": "café"
+              },
+              ", or taking in the natural beauty of its ",
+              {
+                "strong": "coastline"
+              },
+              ", ",
+              {
+                "strong": "Alaçatı"
+              },
+              " promises a memorable experience with an enchanting mix of ",
+              {
+                "em": "history"
+              },
+              ", ",
+              {
+                "em": "culture"
+              },
+              ", and ",
+              {
+                "em": "seaside elegance"
+              },
+              ". "
+            ]
+          ]
+        }
+      },
+      "gallery": {
+        "alacati-1": {
+          "imageAlt": "Stone street with bougainvillea flowers in Alaçatı, Izmir, Turkey",
+          "caption": "Izmir Alaçatı"
+        },
+        "alacati-2": {
+          "imageAlt": "Stone street with bougainvillea flowers in Alaçatı, Izmir, Turkey",
+          "caption": "Izmir Alaçatı"
+        },
+        "alacati-3": {
+          "imageAlt": "Stone street with bougainvillea flowers in Alaçatı, Izmir, Turkey",
+          "caption": "Izmir Alaçatı"
+        }
+      }
+    }
   }
 }

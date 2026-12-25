@@ -2,6 +2,94 @@
   "id": "izmir",
   "modalImages": {
     "ephesus": "/img/places/izmir/ephesus-trip.jpg",
-    "alsancak": "/img/places/izmir/alsancak.webp"
-  }
+    "alsancak": "/img/places/izmir/alsancak.webp",
+    "clock-tower-detail": "/img/places/izmir/izmir-clock-tower2.jpeg",
+    "celsus-library-night": "/img/places/izmir/izmir-efes-gece.jpg",
+    "ephesus-great-theater": "/img/places/izmir/izmir-ephesus-theater.jpeg",
+    "temple-of-artemis": "/img/places/izmir/temple-of-artemis.webp",
+    "kumru": "/img/places/izmir/kumru-yemek.webp",
+    "boyoz": "/img/places/izmir/boyoz-yemek.jpg",
+    "historical-elevator": "/img/places/izmir/izmir-asansor2.jpg",
+    "dario-moreno": "/img/places/izmir/izmir-Dario-Moreno-Harcourt-1952.jpg",
+    "dario-moreno-street": "/img/places/izmir/izmir-Dario-Moreno-Street.jpg",
+    "elevator-terrace": "/img/places/izmir/izmir-asansor-teras.jpg",
+    "alacati-stone-houses": "/img/places/izmir/izmir-alaçatı-taş-ev.webp",
+    "alacati-streets": "/img/places/izmir/izmir-alaçatı4.jpeg",
+    "alacati-windmills": "/img/places/izmir/izmir-alaçatı-windmills.webp",
+    "ilica-beach": "/img/places/izmir/izmir-ilica-plaji.jpg",
+    "delikli-bay": "/img/places/izmir/izmir-delikli-koy-plajı .jpeg"
+  },
+  "attractions": [
+    {
+      "id": "clock-tower",
+      "blocks": [
+        {
+          "id": "main",
+          "image": "/img/places/izmir/izmir-saat-kulesi4.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "ephesus",
+      "blocks": [
+        {
+          "id": "library",
+          "reverse": true,
+          "image": "/img/places/izmir/izmir-efes.jpeg"
+        },
+        {
+          "id": "theater",
+          "image": "/img/places/izmir/izmir-efes-tiyatro2.jpeg",
+          "horizontal": true
+        }
+      ]
+    },
+    {
+      "id": "kemeralti-bazaar",
+      "blocks": [
+        {
+          "id": "main",
+          "reverse": true,
+          "image": "/img/places/izmir/izmir-kemeraltı-çarşı3.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "historical-elevator",
+      "blocks": [
+        {
+          "id": "elevator",
+          "image": "/img/places/izmir/izmir-asansor.jpg"
+        },
+        {
+          "id": "moreno",
+          "reverse": true,
+          "image": "/img/places/izmir/izmir-dario-moreno.jpg",
+          "horizontal": true
+        }
+      ]
+    },
+    {
+      "id": "alacati",
+      "blocks": [
+        {
+          "id": "main"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "alacati-1",
+          "image": "/img/places/izmir/izmir-alaçatı.jpg"
+        },
+        {
+          "id": "alacati-2",
+          "image": "/img/places/izmir/izmir-alaçatı2.jpg"
+        },
+        {
+          "id": "alacati-3",
+          "image": "/img/places/izmir/izmir-alaçatı3.jpg"
+        }
+      ]
+    }
+  ]
 }
