@@ -74,3 +74,58 @@ test("internal destination links exist", async function () {
     }
   }
 });
+
+// ------------ Highlight Tests ------------
+
+const highlights = destinations.filter(
+  (destination) => destination.highlight !== undefined,
+);
+
+test("highlights are configured", () => {
+  assert.ok(highlights.length > 0, "No highlights configured");
+});
+
+test("highlight orders are valid and unique", () => {
+  const orders = new Set();
+
+  for (const { id, highlight } of highlights) {
+    const order = highlight?.order;
+
+    assert.ok(
+      Number.isInteger(order) && order > 0,
+      `Invalid highlight order: ${id}`,
+    );
+
+    assert.ok(!orders.has(order), `Duplicate highlight order: ${order}`);
+
+    orders.add(order);
+  }
+});
+
+test("highlight translations are complete", () => {
+  for (const { id } of highlights) {
+    const text = texts[id]?.highlight;
+
+    assert.ok(text, `Missing highlight translation: ${id}`);
+
+    assert.ok(isNonEmptyText(text.country), `Missing country: ${id}`);
+
+    assert.ok(isNonEmptyText(text.imageAlt), `Missing image alt text: ${id}`);
+  }
+});
+
+test("highlight link overrides are supported", () => {
+  for (const { id, highlight } of highlights) {
+    const { href } = highlight;
+
+    if (href !== undefined) {
+      assert.equal(href, "#", `Invalid highlight link: ${id}`);
+    }
+  }
+});
+
+// ------------ Test Helpers ------------
+
+function isNonEmptyText(value) {
+  return typeof value === "string" && value.trim().length > 0;
+}
