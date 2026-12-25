@@ -1,3 +1,5 @@
+import { loadJSON } from "./jsonLoader.js";
+
 // ------------ Destination Repository ------------
 
 /**
@@ -178,27 +180,4 @@ function isObject(value) {
 
 function isText(value) {
   return typeof value === "string" && value.trim().length > 0;
-}
-
-// ------------ JSON Loading ------------
-
-/**
- * Fetches and parses a JSON resource.
- *
- * @param {URL} url - JSON resource URL.
- * @returns {Promise<unknown>} Parsed JSON content.
- * @throws {Error} If the request fails or the JSON is invalid.
- */
-async function loadJSON(url) {
-  const response = await fetch(url);
-
-  if (!response.ok) {
-    throw new Error(`Could not load ${url}: HTTP ${response.status}`);
-  }
-
-  try {
-    return await response.json();
-  } catch {
-    throw new Error(`Invalid JSON at ${url}`);
-  }
 }
