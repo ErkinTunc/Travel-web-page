@@ -1,0 +1,41 @@
+{
+  "introduction": {
+    "title": "Welcome to Izmir",
+    "paragraphs": [
+      [
+        "Welcome to ",
+        { "strong": "Izmir" },
+        ", a stunning coastal city in Turkey, where ",
+        { "em": "history" },
+        " and ",
+        { "em": "modernity" },
+        " come together to create an unforgettable experience. Known as the ",
+        { "strong": "\"Pearl of the Aegean\"" },
+        ", Izmir offers visitors a unique blend of ",
+        { "strong": "ancient wonders" },
+        ", ",
+        { "strong": "beautiful beaches" },
+        ", lively festivals, and vibrant nightlife. From the ",
+        { "modal": "ephesus", "text": "ancient city of Ephesus" },
+        " to the lively streets of ",
+        { "modal": "alsancak", "text": "Alsancak" },
+        ", Izmir is full of places to explore and ",
+        { "em": "moments to cherish" },
+        "."
+      ],
+      [
+        "Whether you're here for a ",
+        { "strong": "relaxing beach escape" },
+        ", an ",
+        { "strong": "adventurous exploration" },
+        " of historical sites, or a taste of the ",
+        { "strong": "local flavors" },
+        ", Izmir has something for everyone. Get ready to dive into a city where ",
+        { "em": "tradition meets innovation" },
+        ", all set against the breathtaking backdrop of the ",
+        { "strong": "Aegean Sea" },
+        "."
+      ]
+    ]
+  }
+}
