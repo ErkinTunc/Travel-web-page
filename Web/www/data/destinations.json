@@ -1,0 +1,62 @@
+[
+  {
+    "id": "izmir",
+    "cardImage": "/img/places/izmir.jpeg",
+    "href": "/izmir.html"
+  },
+  {
+    "id": "bilbao",
+    "cardImage": "/img/places/bilbao.webp",
+    "href": "/bilbao.html"
+  },
+  {
+    "id": "madrid",
+    "cardImage": "/img/places/madrid.webp",
+    "href": "/madrid.html"
+  },
+  {
+    "id": "montpellier",
+    "cardImage": "/img/places/montpellier-place-comedie.jpg",
+    "href": "https://en.wikipedia.org/wiki/Montpellier"
+  },
+  {
+    "id": "mugla",
+    "cardImage": "/img/places/mugla.jpg",
+    "href": "https://en.wikipedia.org/wiki/Muğla"
+  },
+  {
+    "id": "san-sebastian",
+    "cardImage": "/img/places/san-sebastian.jpg",
+    "href": "https://en.wikipedia.org/wiki/San_Sebastian"
+  },
+  {
+    "id": "paris",
+    "cardImage": "/img/places/paris.jpg",
+    "href": "https://en.wikipedia.org/wiki/Paris"
+  },
+  {
+    "id": "istanbul",
+    "cardImage": "/img/places/istanbul.webp",
+    "href": "https://en.wikipedia.org/wiki/Istanbul"
+  },
+  {
+    "id": "tokyo",
+    "cardImage": "/img/places/tokyo.jpg",
+    "href": "https://en.wikipedia.org/wiki/Tokyo"
+  },
+  {
+    "id": "bali",
+    "cardImage": "/img/places/bali.jpg",
+    "href": "https://en.wikipedia.org/wiki/Bali"
+  },
+  {
+    "id": "vichy",
+    "cardImage": "/img/places/vichy.jpg",
+    "href": "https://en.wikipedia.org/wiki/Vichy"
+  },
+  {
+    "id": "marseille",
+    "cardImage": "/img/places/marseille.jpg",
+    "href": "https://en.wikipedia.org/wiki/Marseille"
+  }
+]

@@ -1,0 +1,428 @@
+{
+  "izmir": {
+    "name": "Izmir",
+    "cardImageAlt": "City of Izmir",
+    "cardSummary": [
+      [
+        "Turkey’s third-largest city, ",
+        {
+          "strong": "Izmir"
+        },
+        " combines ",
+        {
+          "em": "modern energy"
+        },
+        " with a ",
+        {
+          "strong": "rich history"
+        },
+        ". Its ",
+        {
+          "strong": "palm-lined boulevards"
+        },
+        ", ",
+        {
+          "em": "ancient ruins"
+        },
+        ", and proximity to ",
+        {
+          "strong": "Ephesus"
+        },
+        " make it a unique stop, offering vibrant culture, historic sites, and Aegean charm."
+      ]
+    ]
+  },
+  "bilbao": {
+    "name": "Bilbao",
+    "cardImageAlt": "City of Bilbao",
+    "cardSummary": [
+      [
+        "Located in northern Spain, ",
+        {
+          "strong": "Bilbao"
+        },
+        " is a city where ",
+        {
+          "em": "modern architecture"
+        },
+        " meets ",
+        {
+          "strong": "rich Basque culture"
+        },
+        ". Known for the iconic ",
+        {
+          "strong": "Guggenheim Museum"
+        },
+        ", its ",
+        {
+          "em": "charming old town"
+        },
+        ", and vibrant culinary scene, Bilbao offers a unique blend of tradition and innovation."
+      ]
+    ]
+  },
+  "madrid": {
+    "name": "Madrid",
+    "cardImageAlt": "city of Madrid",
+    "cardSummary": [
+      [
+        "The capital of Spain, ",
+        {
+          "strong": "Madrid"
+        },
+        " is a vibrant city where ",
+        {
+          "em": "history"
+        },
+        " and ",
+        {
+          "em": "modernity"
+        },
+        " come together. Renowned for its world-class museums like the ",
+        {
+          "strong": "Prado"
+        },
+        " and ",
+        {
+          "strong": "Reina Sofia"
+        },
+        ", Madrid is a cultural hub with masterpieces by artists such as Velázquez and Picasso. The city's ",
+        {
+          "strong": "historic neighborhoods"
+        },
+        ", such as ",
+        {
+          "em": "La Latina"
+        },
+        " and ",
+        {
+          "em": "Malasaña"
+        },
+        ", are full of lively plazas, traditional tapas bars, and vibrant nightlife."
+      ],
+      [
+        "Madrid is also famous for its ",
+        {
+          "strong": "beautiful parks"
+        },
+        " like ",
+        {
+          "em": "Retiro Park"
+        },
+        ", where you can relax and enjoy the surroundings. The city's ",
+        {
+          "strong": "delicious cuisine"
+        },
+        ", including ",
+        {
+          "em": "jamón ibérico"
+        },
+        " and ",
+        {
+          "strong": "cocido madrileño"
+        },
+        ", adds to its charm. As Spain’s political and cultural center, Madrid offers a dynamic and welcoming atmosphere that makes it a must-visit destination."
+      ]
+    ]
+  },
+  "montpellier": {
+    "name": "Montpellier",
+    "cardImageAlt": "montpellier place de comedie",
+    "cardSummary": [
+      [
+        "Located in southern France, ",
+        {
+          "strong": "Montpellier"
+        },
+        " is known for its ",
+        {
+          "em": "historic architecture"
+        },
+        " and vibrant ",
+        {
+          "strong": "student culture"
+        },
+        ". Key landmarks include the ",
+        {
+          "strong": "Place de la Comédie"
+        },
+        " and the ",
+        {
+          "em": "Fabre Museum"
+        },
+        ". With a blend of Mediterranean charm and modern vibrancy, Montpellier offers a dynamic cultural experience."
+      ]
+    ]
+  },
+  "mugla": {
+    "name": "Muğla",
+    "cardImageAlt": "Muğla landscape",
+    "cardSummary": [
+      [
+        "In southwestern Turkey, ",
+        {
+          "strong": "Muğla"
+        },
+        " is famous for its stunning ",
+        {
+          "em": "Turquoise Coast"
+        },
+        " and picturesque villages. Known for ",
+        {
+          "strong": "Bodrum"
+        },
+        ", ",
+        {
+          "strong": "Marmaris"
+        },
+        ", and ",
+        {
+          "strong": "Fethiye"
+        },
+        ", the region offers beautiful beaches, ancient ruins, and vibrant nightlife. With a relaxed atmosphere and rich history, Muğla is a perfect destination for both relaxation and adventure."
+      ]
+    ]
+  },
+  "san-sebastian": {
+    "name": "San Sebastián",
+    "cardImageAlt": "Beach of San-Sebastian",
+    "cardSummary": [
+      [
+        "Located in Spain's Basque Country, ",
+        {
+          "strong": "San Sebastián"
+        },
+        " is known for its stunning ",
+        {
+          "strong": "La Concha Beach"
+        },
+        " and ",
+        {
+          "strong": "world-class pintxos"
+        },
+        ". The charming ",
+        {
+          "em": "old town"
+        },
+        " and scenic views from ",
+        {
+          "strong": "Monte Igueldo"
+        },
+        " make it a top destination for both food lovers and beachgoers."
+      ]
+    ]
+  },
+  "paris": {
+    "name": "Paris",
+    "cardImageAlt": "Paris city",
+    "cardSummary": [
+      [
+        "The capital of France, ",
+        {
+          "strong": "Paris"
+        },
+        " is famous for its iconic landmarks like the ",
+        {
+          "strong": "Eiffel Tower"
+        },
+        ", ",
+        {
+          "strong": "Louvre Museum"
+        },
+        ", and ",
+        {
+          "strong": "Notre-Dame Cathedral"
+        },
+        ". Known as the \"City of Light,\" Paris offers a blend of ",
+        {
+          "em": "historic charm"
+        },
+        ", ",
+        {
+          "strong": "art"
+        },
+        ", and world-class cuisine, making it a top destination for culture and style."
+      ]
+    ]
+  },
+  "istanbul": {
+    "name": "Istanbul",
+    "cardImageAlt": "Istanbul Bosphorus",
+    "cardSummary": [
+      [
+        "Turkey’s largest city, ",
+        {
+          "strong": "Istanbul"
+        },
+        " straddles both Europe and Asia, blending rich ",
+        {
+          "em": "history"
+        },
+        " and ",
+        {
+          "em": "culture"
+        },
+        ". Known for iconic landmarks like the ",
+        {
+          "strong": "Hagia Sophia"
+        },
+        ", ",
+        {
+          "strong": "Blue Mosque"
+        },
+        ", and ",
+        {
+          "strong": "Topkapi Palace"
+        },
+        ", Istanbul reflects its past as the capital of the Byzantine and Ottoman empires. The bustling ",
+        {
+          "em": "Grand Bazaar"
+        },
+        " and ",
+        {
+          "strong": "Spice Bazaar"
+        },
+        " offer a taste of the city’s vibrant market culture."
+      ],
+      [
+        "Istanbul’s neighborhoods, such as ",
+        {
+          "strong": "Beyoğlu"
+        },
+        " and ",
+        {
+          "strong": "Karaköy"
+        },
+        ", are filled with trendy cafes, galleries, and lively streets. The city’s ",
+        {
+          "strong": "food scene"
+        },
+        " offers everything from street food like ",
+        {
+          "em": "simit"
+        },
+        " and ",
+        {
+          "em": "kebabs"
+        },
+        " to gourmet dining experiences. With stunning views along the ",
+        {
+          "strong": "Bosphorus"
+        },
+        " and a unique blend of Eastern and Western influences, Istanbul is a city where the old and new come together beautifully."
+      ]
+    ]
+  },
+  "tokyo": {
+    "name": "Tokyo",
+    "cardImageAlt": "Tokyo skyline",
+    "cardSummary": [
+      [
+        "Japan’s capital, ",
+        {
+          "strong": "Tokyo"
+        },
+        " is a bustling metropolis known for its ",
+        {
+          "strong": "modern architecture"
+        },
+        ", ",
+        {
+          "em": "ancient temples"
+        },
+        ", and ",
+        {
+          "strong": "innovative cuisine"
+        },
+        ". From the famous ",
+        {
+          "strong": "Shibuya Crossing"
+        },
+        " to serene spots like ",
+        {
+          "em": "Senso-ji Temple"
+        },
+        ", Tokyo offers a mix of traditional and futuristic experiences."
+      ]
+    ]
+  },
+  "bali": {
+    "name": "Bali",
+    "cardImageAlt": "Bali beach",
+    "cardSummary": [
+      [
+        "An Indonesian island, ",
+        {
+          "strong": "Bali"
+        },
+        " is famous for its stunning ",
+        {
+          "strong": "beaches"
+        },
+        ", lush ",
+        {
+          "em": "rice terraces"
+        },
+        ", and vibrant ",
+        {
+          "strong": "Hindu culture"
+        },
+        ". Known for temples like ",
+        {
+          "strong": "Uluwatu"
+        },
+        " and serene spots like ",
+        {
+          "strong": "Ubud"
+        },
+        ", Bali offers a mix of natural beauty, spiritual atmosphere, and world-class resorts."
+      ]
+    ]
+  },
+  "vichy": {
+    "name": "Vichy",
+    "cardImageAlt": "Vichy landscape",
+    "cardSummary": [
+      [
+        "Located in central France, ",
+        {
+          "strong": "Vichy"
+        },
+        " is known for its ",
+        {
+          "em": "therapeutic spas"
+        },
+        " and ",
+        {
+          "strong": "elegant Belle Époque architecture"
+        },
+        ". Famous for its natural mineral waters, the city offers a relaxing atmosphere with beautiful parks, historic landmarks, and a tranquil riverside setting, making it a popular wellness destination."
+      ]
+    ]
+  },
+  "marseille": {
+    "name": "Marseille",
+    "cardImageAlt": "Marseille views",
+    "cardSummary": [
+      [
+        "France’s oldest city, ",
+        {
+          "strong": "Marseille"
+        },
+        " is a lively Mediterranean port known for its historic ",
+        {
+          "em": "Old Port"
+        },
+        ", the iconic ",
+        {
+          "strong": "Notre-Dame de la Garde"
+        },
+        ", and fresh ",
+        {
+          "strong": "seafood cuisine"
+        },
+        ". With a blend of French and Mediterranean influences, Marseille offers coastal charm and rich cultural diversity."
+      ]
+    ]
+  }
+}
