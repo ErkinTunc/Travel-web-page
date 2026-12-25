@@ -44,6 +44,8 @@
     <link rel="stylesheet" href="/styles/styles.css" />
     <!-- JavaScript -->
     <script src="js/index.js" defer></script>
+    <script type="module" src="/js/presentation/highlights.js"></script>
+
     <title>Travel Page</title>
   </head>
   <body>
@@ -108,41 +110,8 @@
       </section>
       <section id="highlights">
         <h2>Highlights</h2>
-        <ul id="destinations">
-          <li class="destination">
-            <article>
-              <a href="/madrid.html">
-                <img
-                  src="/img/places/madrid.webp"
-                  alt="Skyline and cultural landmarks of Madrid, Spain"
-                />
-                <p>Madrid <strong>Spain</strong></p>
-              </a>
-            </article>
-          </li>
-          <li class="destination">
-            <article>
-              <a href="/izmir.html">
-                <img
-                  src="/img/places/izmir.jpeg"
-                  alt="Izmir Clock Tower in Konak Square, Turkey"
-                />
-                <p>Izmir <strong>Turkey</strong></p>
-              </a>
-            </article>
-          </li>
-          <li class="destination">
-            <article>
-              <a href="#">
-                <img
-                  src="/img/places/tokyo.jpg"
-                  alt="Tokyo city skyline with modern buildings and lights, Japan"
-                />
-                <p>Tokyo <strong>Japan</strong></p>
-              </a>
-            </article>
-          </li>
-        </ul>
+        <p id="highlight-status" role="status">Loading highlights...</p>
+        <ul id="destinations" aria-busy="true"></ul>
       </section>
     </main>
     <footer>
