@@ -1,27 +1,45 @@
 import { loadCity } from "../repositories/cityRepository.js";
 import { createMarkdownParagraph } from "./markdownRenderer.js";
+import { renderAttractions } from "./attractionRenderer.js";
 
 // ------------ Page Initialization --------------
 
 /**
- * Loads city content, renders the introduction and manages
- * its loading and error states.
+ * Loads the city once and renders the available content sections.
  */
 async function initializeCityPage() {
   const cityId = document.querySelector("main").dataset.cityId;
-  const section = document.getElementById("city-introduction");
-  const content = document.getElementById("introduction-content");
-  const status = document.getElementById("introduction-status");
+  const introductionSection = document.getElementById("city-introduction");
+  const introductionContent = document.getElementById("introduction-content");
+  const introductionStatus = document.getElementById("introduction-status");
+
+  const attractionsSection = document.getElementById("cities-beauties");
+  const attractionsList = document.getElementById("attractions-list");
+  const attractionsStatus = document.getElementById("attractions-status");
 
   try {
     const { city, text } = await loadCity(cityId);
 
-    renderIntroduction(content, text.introduction, city.modalImages);
+    renderIntroduction(introductionContent, text.introduction, city.modalImages);
+
+    if (attractionsList) {
+      renderAttractions(attractionsList, city.attractions, text.attractions, city.modalImages);
+      attractionsStatus.hidden = true;
+    }
   } catch (error) {
-    status.textContent = "Could not load city introduction.";
+    introductionStatus.textContent = "Could not load city introduction.";
+
+    if (attractionsStatus) {
+      attractionsStatus.textContent = "Could not load city attractions.";
+    }
+
     console.error(error);
   } finally {
-    section.setAttribute("aria-busy", "false");
+    introductionSection.setAttribute("aria-busy", "false");
+
+    if (attractionsList) {
+      attractionsSection.setAttribute("aria-busy", "false");
+    }
   }
 }
 

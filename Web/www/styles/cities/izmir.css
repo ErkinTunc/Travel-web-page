@@ -65,7 +65,7 @@ body {
   width: 26rem;
 }
 
-#row-images {
+.row-images {
   display: flex;
   flex-direction: row;
   justify-content: space-around;
@@ -73,7 +73,7 @@ body {
   margin: 2rem 0;
 }
 
-#row-images img {
+.row-images img {
   margin: 0.5rem;
 }
 
@@ -229,12 +229,12 @@ body {
 }
 
 @media (max-width: 30rem) {
-  /* #row-images {
+  /* .row-images {
     margin: 2rem 0;
     justify-content: center;
   }
 
-  #row-images img {
+  .row-images img {
     width: 6rem;
     height: 18rem;
     margin: 0.2rem;
@@ -244,3 +244,4 @@ body {
     margin-left: 0;
   }
 }
+

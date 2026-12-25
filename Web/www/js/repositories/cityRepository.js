@@ -26,31 +26,129 @@ export async function loadCity(cityId, baseURL = new URL("../../", import.meta.u
   return { city, text };
 }
 
-// ------------ Data Validation --------------
+// ------------ City Validation --------------
 
 /**
- * Validates city identity, introduction and modal references.
+ * Validates the city and the content sections it provides.
  */
 function validateCityData(cityId, city, text) {
   if (city?.id !== cityId || !isObject(city.modalImages)) {
     throw new Error(`Invalid city data: ${cityId}`);
   }
 
-  const introduction = text?.introduction;
-
-  if (!isText(introduction?.title) ||
-      !isNonEmptyArray(introduction?.paragraphs)) {
+  if (!isText(text?.introduction?.title)) {
     throw new Error(`Invalid introduction: ${cityId}`);
   }
 
-  for (const paragraph of introduction.paragraphs) {
+  validateParagraphs(text.introduction.paragraphs, city.modalImages, "introduction");
+
+  if (city.attractions !== undefined || text.attractions !== undefined) {
+    validateAttractions(city, text);
+  }
+}
+
+// ------------ Attraction Validation --------------
+
+/**
+ * Validates each attraction, its content blocks and optional gallery.
+ */
+function validateAttractions(city, text) {
+  validateMatchingIds(city.attractions, text.attractions, "attractions");
+
+  for (const attraction of city.attractions) {
+    const translation = text.attractions[attraction.id];
+
+    if (!isObject(translation)) {
+      throw new Error(`Invalid attraction translation: ${attraction.id}`);
+    }
+
+    validateMatchingIds(attraction.blocks, translation.blocks, attraction.id);
+
+    for (const block of attraction.blocks) {
+      validateBlock(block, translation.blocks[block.id], city.modalImages, attraction.id);
+    }
+
+    if (attraction.gallery !== undefined || translation.gallery !== undefined) {
+      validateMatchingIds(attraction.gallery, translation.gallery, `${attraction.id} gallery`);
+
+      for (const image of attraction.gallery) {
+        validateImage(image.image, translation.gallery[image.id], image.id);
+      }
+    }
+  }
+}
+
+function validateBlock(block, text, modalImages, attractionId) {
+  const context = `${attractionId}/${block.id}`;
+
+  if (!isObject(text)) {
+    throw new Error(`Invalid block translation: ${context}`);
+  }
+
+  if (text.title !== undefined && !isText(text.title)) {
+    throw new Error(`Invalid block title: ${context}`);
+  }
+
+  if (block.image !== undefined) {
+    validateImage(block.image, text, context);
+  }
+
+  if ((block.reverse !== undefined && typeof block.reverse !== "boolean") ||
+      (block.horizontal !== undefined && typeof block.horizontal !== "boolean")) {
+    throw new Error(`Invalid image layout: ${context}`);
+  }
+
+  validateParagraphs(text.paragraphs, modalImages, context);
+}
+
+/**
+ * Ensures records have unique IDs and matching translations.
+ */
+function validateMatchingIds(records, translations, context) {
+  if (!isNonEmptyArray(records) || !isObject(translations)) {
+    throw new Error(`Invalid data or translations: ${context}`);
+  }
+
+  const ids = new Set();
+
+  for (const record of records) {
+    const id = record?.id;
+
+    if (!isText(id) || ids.has(id) || !Object.hasOwn(translations, id)) {
+      throw new Error(`Invalid, duplicate or untranslated ID: ${context}/${id}`);
+    }
+
+    ids.add(id);
+  }
+
+  if (Object.keys(translations).length !== ids.size) {
+    throw new Error(`IDs do not match translations: ${context}`);
+  }
+}
+
+function validateImage(imagePath, text, context) {
+  if (!isValidImagePath(imagePath) ||
+      !isText(text?.imageAlt) ||
+      !isText(text?.caption)) {
+    throw new Error(`Invalid image or image text: ${context}`);
+  }
+}
+
+// ------------ Markdown Validation --------------
+
+function validateParagraphs(paragraphs, modalImages, context) {
+  if (!isNonEmptyArray(paragraphs)) {
+    throw new Error(`Missing paragraphs: ${context}`);
+  }
+
+  for (const paragraph of paragraphs) {
     if (!isText(paragraph)) {
-      throw new Error(`Invalid introduction paragraph: ${cityId}`);
+      throw new Error(`Invalid Markdown paragraph: ${context}`);
     }
 
     const tokens = parseMarkdown(paragraph);
 
-    validateModalReferences(tokens, city.modalImages);
+    validateModalReferences(tokens, modalImages);
   }
 }
 
@@ -77,14 +175,16 @@ function validateModalImage(id, modalImages) {
     throw new Error(`Unknown modal image: ${id}`);
   }
 
-  const imagePath = modalImages[id];
-
-  if (!isText(imagePath) || !imagePath.startsWith("/img/")) {
+  if (!isValidImagePath(modalImages[id])) {
     throw new Error(`Invalid modal image: ${id}`);
   }
 }
 
 // ------------ Validation Helpers --------------
+
+function isValidImagePath(value) {
+  return isText(value) && value.startsWith("/img/");
+}
 
 function isValidCityId(cityId) {
   return typeof cityId === "string" && /^[a-z0-9-]+$/.test(cityId);
